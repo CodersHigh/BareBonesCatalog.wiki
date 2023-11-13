@@ -1,5 +1,7 @@
 # Core Data
 
+<img width="200" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/f723eff3-0a50-432c-8081-1b74b784101a">
+
 <details>
 <summary><h3>WWDC - Core Data</h3></summary>
 <div>
@@ -29,6 +31,8 @@ WWDC 22
 
 
 # With CloudKit
+
+<img width="200" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/49b69b43-7b58-41ee-ab58-ff19b565fc3f">
 
 <details>
 <summary><h3>WWDC - Core Data & CloudKit</h3></summary>
