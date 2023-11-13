@@ -2,9 +2,7 @@
 
 <img width="200" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/f723eff3-0a50-432c-8081-1b74b784101a">
 
-<details>
-<summary><h3>WWDC - Core Data</h3></summary>
-<div>
+### WWDC - Core Data
 
 WWDC 15
 - [What's New in Core Data](https://developer.apple.com/videos/wwdc2015)
@@ -25,18 +23,12 @@ WWDC 21
 WWDC 22
 - [Evolve your Core Data schema](https://developer.apple.com/videos/play/wwdc2022/10120/)
 
-</div>
-</details>
-
-
 
 # With CloudKit
 
 <img width="200" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/49b69b43-7b58-41ee-ab58-ff19b565fc3f">
 
-<details>
-<summary><h3>WWDC - Core Data & CloudKit</h3></summary>
-<div>
+### WWDC - Core Data & CloudKit
 
 WWDC 19
 - [Using Core Data With CloudKit](https://developer.apple.com/videos/play/wwdc2019/202/)
@@ -50,8 +42,6 @@ WWDC 21
 WWDC 22
 - [Optimize your use of Core Data and CloudKit](https://developer.apple.com/videos/play/wwdc2022/10119/)
 
-</div>
-</details>
 
 # Bare Bones
 [SwiftUI 기반 메모 앱](https://github.com/CodersHigh/CoreData_BareBones)
