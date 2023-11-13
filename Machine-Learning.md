@@ -64,10 +64,9 @@ WWDC 22
 
 
 
-# 아이패드 머신러닝
-[3일간의 아이패드 머신러닝 체험기](https://www.youtube.com/watch?v=nindsZHB7V4)
-
 # Others
+[3일간의 아이패드 머신러닝 체험기](https://www.youtube.com/watch?v=nindsZHB7V4)
+  
 [Explore the machine learning development experience](https://developer.apple.com/videos/play/wwdc2022/10017/)
 
 [Designing Great ML Experiences](https://developer.apple.com/videos/play/wwdc2019/803/)
