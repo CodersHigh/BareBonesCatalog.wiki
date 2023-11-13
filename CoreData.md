@@ -1,5 +1,9 @@
 # Core Data
-### WWDC - Core Data
+
+<details>
+<summary><h3>WWDC - Core Data</h3></summary>
+<div>
+
 WWDC 15
 - [What's New in Core Data](https://developer.apple.com/videos/wwdc2015)
   
@@ -19,8 +23,17 @@ WWDC 21
 WWDC 22
 - [Evolve your Core Data schema](https://developer.apple.com/videos/play/wwdc2022/10120/)
 
+</div>
+</details>
+
+
+
 # With CloudKit
-### WWDC - Core Data & CloudKit
+
+<details>
+<summary><h3>WWDC - Core Data & CloudKit</h3></summary>
+<div>
+
 WWDC 19
 - [Using Core Data With CloudKit](https://developer.apple.com/videos/play/wwdc2019/202/)
 
@@ -32,3 +45,6 @@ WWDC 21
 
 WWDC 22
 - [Optimize your use of Core Data and CloudKit](https://developer.apple.com/videos/play/wwdc2022/10119/)
+
+</div>
+</details>
