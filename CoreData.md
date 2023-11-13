@@ -1,4 +1,4 @@
-# Core Data
+# CoreData
 
 <img width="200" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/f723eff3-0a50-432c-8081-1b74b784101a">
 
