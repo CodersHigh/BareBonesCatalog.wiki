@@ -2,9 +2,7 @@
 
 <img width="200" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/4267d967-2f21-461a-814a-c659d8e3ac3e">
 
-<details>
-<summary><h3>WWDC - Create ML</h3></summary>
-<div>
+### WWDC - Create ML
 
 WWDC 18
 - [Introducing Create ML](https://developer.apple.com/videos/play/wwdc2018/703/)
@@ -22,17 +20,12 @@ WWDC 21
 WWDC 22
 - [Get to know Create ML Components](https://developer.apple.com/videos/play/wwdc2022/10019/)
 
-</div>
-</details>
-
 
 # Core ML
 
 <img width="200" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/0f3dd22e-a4f9-4e90-8c60-e255abb1f919">
 
-<details>
-<summary><h3>WWDC - Core ML</h3></summary>
-<div>
+### WWDC - Core ML
 
 WWDC 18
 - [Vision with Core ML](https://developer.apple.com/videos/play/wwdc2018/717/)
@@ -41,17 +34,12 @@ WWDC 19
 - [What's New in Machine Learning](https://developer.apple.com/videos/play/wwdc2019/209/)
 - [Creating Great Apps Using Core ML and ARKit](https://developer.apple.com/videos/play/wwdc2019/228/)
 
-</div>
-</details>
-
 
 # Vision
 
 <img width="200" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/a43c5273-5f93-4e41-9ed9-8c2727778ad2">
 
-<details>
-<summary><h3>WWDC - Vision</h3></summary>
-<div>
+### WWDC - Vision
 
 WWDC 18
 - [Vision with Core ML](https://developer.apple.com/videos/play/wwdc2018/717/)
