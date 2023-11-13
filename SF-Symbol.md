@@ -1,7 +1,7 @@
 
 # SF Symbol
 
-<img width="200" src="">
+<img width="200" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/82993bd5-b9dc-415b-9204-b7fa122c4d68">
 
 ### WWDC - SF Symbol
 
