@@ -21,6 +21,8 @@ WWDC 21
 # Bare Bones
 [SwiftUI 기반 화면 녹화 앱](https://github.com/CodersHigh/ReplayKit_Barebones)
 
+<img width="300" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/60d310b0-1cfd-42fc-8b1c-53904f35d4af">
+
 
 # Others
 [ReplayKit Example](https://github.com/chizcake/ReplayKitExample)  
