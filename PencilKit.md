@@ -13,4 +13,6 @@ WWDC 20
 
 
 # Bare Bones
-[SwiftUI 기반 드로잉 앱](https://github.com/CodersHigh/PencilKit_Barebones)
+|[SwiftUI 기반 드로잉 앱](https://github.com/CodersHigh/PencilKit_Barebones)|
+|:---:|
+|<img width="150" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/55c55d3d-2e1c-4e0d-a7cd-c4b3787548e4">|
