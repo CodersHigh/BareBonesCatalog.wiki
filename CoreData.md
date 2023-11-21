@@ -45,3 +45,6 @@ WWDC 22
 
 # Bare Bones
 [SwiftUI 기반 메모 앱](https://github.com/CodersHigh/CoreData_BareBones)
+
+<img width="300" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/b5bd8b2c-c293-40a1-89cb-c08858a324e1">
+
