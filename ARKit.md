@@ -33,9 +33,9 @@ Tech Talks
 - [Face Tracking with ARKit](https://developer.apple.com/videos/play/tech-talks/601/)
 
 # Bare Bones
-[SwiftUI 기반 (3D 모델 배치) 증강현실 앱](https://github.com/CodersHigh/ARKit_Barebones)
-
-<img width="300" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/923fc60d-e517-44dd-9013-6bb47afc636f">
+|[SwiftUI 기반 (3D 모델 배치) 증강현실 앱](https://github.com/CodersHigh/ARKit_Barebones)|
+|:---:|
+|<img width="150" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/6c155edb-a642-499d-9bf5-488cf9a2ae93">|
        
 
 # Others
