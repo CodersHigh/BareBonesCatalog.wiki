@@ -37,9 +37,9 @@ WWDC 22
 - [Optimize your use of Core Data and CloudKit](https://developer.apple.com/videos/play/wwdc2022/10119/)
 
 # Bare Bones
-[SwiftUI 기반 포토 다이어리 공유 앱](https://github.com/CodersHigh/CloudKit_Barebones)
-
-<img width="300" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/7b080b2b-d133-464a-b304-2b8edb597861">
+|[SwiftUI 기반 포토 다이어리 공유 앱](https://github.com/CodersHigh/CloudKit_Barebones)|
+|:---:|
+|<img width="150" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/f5d4c9b2-dc7d-416a-b2d0-50df808f94e7">|
 
 
 # Others
