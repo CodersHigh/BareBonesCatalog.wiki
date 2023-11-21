@@ -1,6 +1,4 @@
 
-# App Clip
-
 <img width="200" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/cb8fd70f-e172-4bbf-aecb-68612b955dbd">
 
 
