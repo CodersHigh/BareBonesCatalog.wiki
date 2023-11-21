@@ -48,7 +48,10 @@ WWDC 20
 
 
 # Bare Bones
-[UIKit 기반 간단한 지도 앱](https://github.com/CodersHigh/MapKit_BareBones)
+|[UIKit 기반 간단한 지도 앱](https://github.com/CodersHigh/MapKit_BareBones)|
+|:---:|
+|<img width="150" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/e34c7512-652c-41fe-97ed-603e946bc257">|
+
 
 # Others
 [MapVote](https://github.com/lingostar/MapVote)
