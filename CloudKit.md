@@ -39,5 +39,8 @@ WWDC 22
 # Bare Bones
 [SwiftUI 기반 포토 다이어리 공유 앱](https://github.com/CodersHigh/CloudKit_Barebones)
 
+<img width="300" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/7b080b2b-d133-464a-b304-2b8edb597861">
+
+
 # Others
 [OverView](https://velog.io/@idevkang/CoreData-CloudKit-Overview)
