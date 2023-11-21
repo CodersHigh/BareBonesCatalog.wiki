@@ -15,5 +15,8 @@ WWDC 21
 # Bare Bones
 [SwiftUI 기반 힐링 비디오 감상 앱](https://github.com/CodersHigh/AVKit_Barebones)
 
+<img width="300" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/82077719-ae8c-49cf-a64d-37832d6b7648">
+
+
 # Deepening
 [SwiftUI 기반 API로 받아온 비디오 재생 앱](https://github.com/CodersHigh/AVKit_Deepening1)
