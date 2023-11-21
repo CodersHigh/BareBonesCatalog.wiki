@@ -35,7 +35,8 @@ Tech Talks
 # Bare Bones
 [SwiftUI 기반 (3D 모델 배치) 증강현실 앱](https://github.com/CodersHigh/ARKit_Barebones)
 
-<img width="300" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/d8dd94e6-4758-435e-9432-54c952cd3ff1">       
+<img width="300" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/923fc60d-e517-44dd-9013-6bb47afc636f">
+       
 
 # Others
 [AR Overview1](https://www.youtube.com/watch?v=eAeYzDH8bg0&feature=youtu.be)  
