@@ -9,6 +9,25 @@ Bare Bones 프로젝트는 Apple 이 다루는 폭 넓은 기술 분야 각각�
 아래와 같이 오픈소스 코드 프로젝트에 기여할 컨트리뷰터를 모집합니다.
 
 # Content
+
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/6a0963d3-1627-4288-8c16-55dd57c932e9">
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/86445b56-a60e-45fb-9a50-4816dcc61eb6">
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/9f09b446-0291-49ef-9bb9-fe1522f0620f">
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/a333bac9-1c2d-4cf4-a2f6-8d1f9bcf8b13">
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/7577c3c6-93f7-4761-b9ce-86dcb0444f57">
+<br/>
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/391817a2-2eb9-4518-b4b1-0ee611e7172f">
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/a07eafcd-9371-4ee8-975b-b49b5bf4c01a">
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/3f41c7f0-ffa2-4618-a96a-b2c89d6859d8">
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/28f7cf6d-3109-4dd3-b21b-387890ab8ec7">
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/f73d02fd-14cb-4ea2-9466-46924c4c6e54">
+<br/>
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/95bc969c-d5df-4be4-ba96-9d16b5c9ddb4">
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/2b3d2027-e994-415d-8f4a-5f0174183612">
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/ab791fd9-1ae8-40c7-92d5-8a95d86eae60">
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/7e276ef8-1776-491c-ac5f-d67284724098">
+<img width="100" alt="image" src="https://github.com/CodersHigh/BareBonesCatalog/assets/72330884/4a3d05a7-4513-42a9-9fa9-1fb54775004c">
+
 - [AutoLayout](https://github.com/CodersHigh/BareBonesCatalog/wiki/%08AutoLayout)
   - [WWDC - Mysteries of Auto Layout](https://github.com/CodersHigh/BareBonesCatalog/wiki/%08AutoLayout#wwdc---mysteries-of-auto-layout) 
 - [AppClip](https://github.com/CodersHigh/BareBonesCatalog/wiki/App-Clip)
